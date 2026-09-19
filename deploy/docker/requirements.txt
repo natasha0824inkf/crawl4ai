@@ -10,7 +10,7 @@ email-validator==2.2.0
 sse-starlette==2.2.1
 pydantic>=2.11
 rank-bm25==0.2.2
-anyio==4.9.0
+anyio==4.14.2
 PyJWT==2.10.1
 mcp>=1.18.0
 websockets>=15.0.1
